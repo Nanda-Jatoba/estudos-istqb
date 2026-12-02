@@ -188,7 +188,9 @@ ctfl: {
 2. Escrever o guia seguindo a seção 3 deste arquivo
 3. Extrair o exame oficial seguindo a seção 5
 4. Escrever o banco próprio seguindo a seção 4 (dobro da distribuição oficial)
-5. Criar a `<div class="page">`, a entrada em `CERTS`, o card na home e os links do sumário
+5. Criar a `<div class="page">`, a entrada em `CERTS`, o card na home e os links do sumário.
+   O card precisa de `data-goto` (id da certificação) e `data-nivel` (`fundamental`, `avancado`
+   ou `especialista`) — é o `data-nivel` que alimenta o filtro por tipo e a contagem dos chips
 6. Rodar o checklist da seção 6 e publicar
 
 ---
