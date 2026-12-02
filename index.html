@@ -154,10 +154,11 @@
 
   /* SUMÁRIO */
   .toc {
-    background: var(--bg-soft);
+    background: var(--bg);
+    border: 0.5px solid var(--border);
     border-radius: 12px;
     padding: 32px 36px;
-    margin-bottom: 64px;
+    margin-bottom: 28px;
     page-break-after: always;
   }
 
@@ -207,7 +208,7 @@
 
   /* CAPÍTULOS */
   .pane-guia .chapter {
-    margin-bottom: 80px;
+    margin-bottom: 56px;
     page-break-before: always;
   }
 
@@ -608,10 +609,11 @@
 
   /* ===== PÁGINA DE GLOSSÁRIO DE SIGLAS ===== */
   .acronyms-page {
-    background: var(--bg-soft);
+    background: var(--bg);
+    border: 0.5px solid var(--border);
     border-radius: 12px;
     padding: 36px 40px;
-    margin-bottom: 60px;
+    margin-bottom: 28px;
     page-break-after: always;
   }
 
@@ -638,9 +640,23 @@
     margin: 28px 0 12px;
   }
 
-  .acronyms-section-title:first-of-type {
-    margin-top: 0;
-  }
+  .acronyms-section-title:first-child { margin-top: 0; }
+
+  /* nada de bloco colado no anterior dentro das páginas de apoio */
+  .acronyms-page > .card + .card,
+  .acronyms-page > .pros-cons + .card,
+  .acronyms-page > .card + .pros-cons { margin-top: 12px; }
+  .acronyms-page > .tip-box + .acronyms-intro,
+  .acronyms-page > .warning-box + .acronyms-intro,
+  .acronyms-page > .key-row + .acronyms-intro { margin-top: 18px; }
+  .acronyms-page > .grid-3 + .acronyms-section-title,
+  .acronyms-page > .card + .acronyms-section-title,
+  .acronyms-page > .key-row + .acronyms-section-title { margin-top: 28px; }
+
+  /* sem sobra de margem no fim de cada bloco */
+  .acronyms-page > :last-child,
+  .toc > :last-child { margin-bottom: 0; }
+  .glossary-group:last-of-type { margin-bottom: 0; }
 
   .acronyms-list {
     display: grid;
@@ -1539,7 +1555,7 @@
 
 /* Pontos-chave finais */
 .final-key-points {
-  margin-top: 60px;
+  margin-top: 56px;
   padding: 32px;
   background: var(--accent-soft);
   border-left: 3px solid var(--accent);
@@ -2318,6 +2334,7 @@ body { overflow-x: hidden; }
     body { background: #fff; }
     .page { display: block !important; }
     .step, .cert-card, .slot, .qual-card, .qual-steps li { page-break-inside: avoid; }
+    .toc, .acronyms-page, .pane-guia .chapter { margin-bottom: 0; }
   }
 
 
