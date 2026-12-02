@@ -206,7 +206,7 @@
   }
 
   /* CAPÍTULOS */
-  .chapter {
+  .pane-guia .chapter {
     margin-bottom: 80px;
     page-break-before: always;
   }
@@ -732,7 +732,7 @@
     .theme-toggle { display: none !important; }
     body { background: white; }
     .container { padding: 0; max-width: 100%; }
-    .chapter { page-break-before: always; }
+    .pane-guia .chapter { page-break-before: always; }
     .cover { page-break-after: always; }
     .toc { page-break-after: always; }
     .acronyms-page { page-break-after: always; }
@@ -1027,6 +1027,7 @@
     margin-bottom: 20px;
     line-height: 1.6;
     color: var(--primary);
+      white-space: pre-line;
   }
 
   .options-list {
@@ -9167,7 +9168,7 @@ const OFFICIAL_QUESTIONS = [
   },
   {
     id: 1005, chapter: 1, chapterName: "Estratégia e Abordagem", difficulty: "K2", points: 1,
-    question: "Questão 5 — Relacione as abordagens de testes de regressão (1–4) com o cenário em que elas agregam MAIS valor (A–D):\n\n1. Teste de regressão incremental · 2. Teste de regressão baseado em riscos · 3. Teste de regressão orientado para DevOps · 4. Teste de regressão colaborativo\n\nA. Detectar defeitos não intencionais quando a cobertura da automação de testes é incompleta · B. Garantia de feedback rápido após cada integração de código · C. Validação da estabilidade de uma implantação em pré-produção ou produção com monitoramento · D. Decidir quais áreas de regressão precisam de atenção após alterações frequentes em recursos de alto risco",
+    question: "Questão 5 — Relacione as abordagens de testes de regressão (1–4) com o cenário em que elas agregam MAIS valor (A–D):\n\n1. Teste de regressão incremental\n2. Teste de regressão baseado em riscos\n3. Teste de regressão orientado para DevOps\n4. Teste de regressão colaborativo\n\nA. Detectar defeitos não intencionais quando a cobertura da automação de testes é incompleta\nB. Garantia de feedback rápido após cada integração de código\nC. Validação da estabilidade de uma implantação em pré-produção ou produção com monitoramento\nD. Decidir quais áreas de regressão precisam de atenção após alterações frequentes em recursos de alto risco",
     options: [ "1A, 2C, 3B, 4D", "1B, 2D, 3C, 4A", "1B, 2A, 3D, 4C", "1D, 2B, 3A, 4C" ],
     correct: 1,
     explanations: [
@@ -9377,7 +9378,7 @@ const OFFICIAL_QUESTIONS = [
   },
   {
     id: 1017, chapter: 3, chapterName: "Gerenciamento e Melhoria", difficulty: "K2", points: 1,
-    question: "Questão 17 — Relacione cada item (1–4) com a finalidade a que se destina (A–D) ao iniciar a melhoria de processo de teste no desenvolvimento ágil.\n\n1. Retrospectivas focadas em testes · 2. Autoavaliações de testes ágeis · 3. Oficinas conjuntas de risco · 4. Abordagens de testar primeiro (ATDD/BDD)\n\nA. Estabelecer uma linha de base e identificar lacunas na abordagem de teste atual · B. Fornecer feedback mais precoce e mais prático no pipeline de CI/CD · C. Criar um senso de responsabilidade compartilhada pelas metas de qualidade por meio da reflexão · D. Alinhar os esforços de melhoria com os riscos de negócios e os riscos de produto",
+    question: "Questão 17 — Relacione cada item (1–4) com a finalidade a que se destina (A–D) ao iniciar a melhoria de processo de teste no desenvolvimento ágil.\n\n1. Retrospectivas focadas em testes\n2. Autoavaliações de testes ágeis\n3. Oficinas conjuntas de risco\n4. Abordagens de testar primeiro (ATDD/BDD)\n\nA. Estabelecer uma linha de base e identificar lacunas na abordagem de teste atual\nB. Fornecer feedback mais precoce e mais prático no pipeline de CI/CD\nC. Criar um senso de responsabilidade compartilhada pelas metas de qualidade por meio da reflexão\nD. Alinhar os esforços de melhoria com os riscos de negócios e os riscos de produto",
     options: [ "1C, 2A, 3B, 4D", "1B, 2C, 3D, 4A", "1A, 2D, 3C, 4B", "1C, 2A, 3D, 4B" ],
     correct: 3,
     explanations: [
@@ -9531,7 +9532,7 @@ const OFFICIAL_QUESTIONS = [
   },
   {
     id: 1026, chapter: 4, chapterName: "Shift-left", difficulty: "K2", points: 1,
-    question: "Questão 26 — Relacione as técnicas de documentação de requisitos (1–4) com a forma como contribuem para a clareza e a testabilidade (A–D).\n\n1. Histórias do usuário · 2. BPMN · 3. Diagramas de transição de estados · 4. Glossários\n\nA. Fornecem terminologia consistente que evita mal-entendidos nos critérios de aceite · B. Descrevem a funcionalidade em formato narrativo conciso, com foco no valor para o usuário · C. Mostram fluxos de trabalho estruturados e responsabilidades para analisar a consistência do processo · D. Visualizam o comportamento do sistema em diferentes estados para validar casos de borda",
+    question: "Questão 26 — Relacione as técnicas de documentação de requisitos (1–4) com a forma como contribuem para a clareza e a testabilidade (A–D).\n\n1. Histórias do usuário\n2. BPMN\n3. Diagramas de transição de estados\n4. Glossários\n\nA. Fornecem terminologia consistente que evita mal-entendidos nos critérios de aceite\nB. Descrevem a funcionalidade em formato narrativo conciso, com foco no valor para o usuário\nC. Mostram fluxos de trabalho estruturados e responsabilidades para analisar a consistência do processo\nD. Visualizam o comportamento do sistema em diferentes estados para validar casos de borda",
     options: [ "1D, 2B, 3C, 4A", "1B, 2C, 3D, 4A", "1C, 2A, 3B, 4D", "1A, 2D, 3C, 4B" ],
     correct: 1,
     explanations: [
@@ -9557,7 +9558,7 @@ const OFFICIAL_QUESTIONS = [
   },
   {
     id: 1028, chapter: 5, chapterName: "Abordagens e Técnicas", difficulty: "K2", points: 1,
-    question: "Questão 28 — Relacione cada tipo de teste heurístico (1–4) com a descrição (A–D).\n\n1. Diretrizes · 2. Listas de verificação genéricas · 3. Regras práticas · 4. Analogias/metáforas\n\nA. Um testador compara o aplicativo a um ambiente familiar, como um passeio pela cidade, para gerar diversas condições de teste · B. Um testador lembra-se do princípio de que os defeitos costumam reaparecer nos componentes onde foram encontrados anteriormente · C. Um testador se baseia em lembretes estruturados de características comuns de qualidade, como usabilidade e segurança · D. Um testador segue um princípio como “teste cedo” para evitar a descoberta tardia de defeitos",
+    question: "Questão 28 — Relacione cada tipo de teste heurístico (1–4) com a descrição (A–D).\n\n1. Diretrizes\n2. Listas de verificação genéricas\n3. Regras práticas\n4. Analogias/metáforas\n\nA. Um testador compara o aplicativo a um ambiente familiar, como um passeio pela cidade, para gerar diversas condições de teste\nB. Um testador lembra-se do princípio de que os defeitos costumam reaparecer nos componentes onde foram encontrados anteriormente\nC. Um testador se baseia em lembretes estruturados de características comuns de qualidade, como usabilidade e segurança\nD. Um testador segue um princípio como “teste cedo” para evitar a descoberta tardia de defeitos",
     options: [ "1D, 2C, 3A, 4B", "1B, 2D, 3A, 4C", "1D, 2C, 3B, 4A", "1C, 2B, 3D, 4A" ],
     correct: 2,
     explanations: [
@@ -12956,7 +12957,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1005, chapter: 1, chapterName: "Fundamentos de Teste", difficulty: "K2", points: 1,
-    question: "Set A · Questão 5 — Qual dos seguintes fatores tem uma influência SIGNIFICATIVA na abordagem do teste? i. O SDLC ii. O número de defeitos detectados em projetos anteriores iii. Os riscos identificados do produto iv. Novos requisitos regulamentares impõem testes caixa-branca formais. v. Configuração do ambiente de teste",
+    question: "Set A · Questão 5 — Qual dos seguintes fatores tem uma influência SIGNIFICATIVA na abordagem do teste?\ni. O SDLC\nii. O número de defeitos detectados em projetos anteriores\niii. Os riscos identificados do produto\niv. Novos requisitos regulamentares impõem testes caixa-branca formais.\nv. Configuração do ambiente de teste",
     options: [
       "i, ii têm influência significativa",
       "i, iii, iv têm influência significativa",
@@ -12994,7 +12995,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1007, chapter: 1, chapterName: "Fundamentos de Teste", difficulty: "K2", points: 1,
-    question: "Set A · Questão 7 — Quais das seguintes habilidades (iv) são as habilidades MAIS importantes de um testador? i. Ter conhecimento da área ii. Criando uma visão de produto iii. Ser um bom jogador de equipe iv. Planejar e organizar o trabalho da equipe. v. Pensamento crítico",
+    question: "Set A · Questão 7 — Quais das seguintes habilidades (iv) são as habilidades MAIS importantes de um testador?\ni. Ter conhecimento da área\nii. Criando uma visão de produto\niii. Ser um bom jogador de equipe\niv. Planejar e organizar o trabalho da equipe.\nv. Pensamento crítico",
     options: [
       "ii e iv são importantes",
       "i, iii e v são importantes",
@@ -13102,7 +13103,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1013, chapter: 2, chapterName: "Ciclo de Vida", difficulty: "K2", points: 1,
-    question: "Set A · Questão 13 — Quais tipos de falhas (1-4) se encaixam melhor em quais níveis de teste (AD)? 1. Falhas no comportamento do sistema quando este se desvia das necessidades de negócio do usuário. 2. Falhas na comunicação entre componentes 3. Falhas de lógica no código 4. Falhas na implementação incorreta de regras de negócio A. Teste de componentes B. Teste de integração de componentes C. Teste de sistema D. Testes de aceite",
+    question: "Set A · Questão 13 — Quais tipos de falhas (1-4) se encaixam melhor em quais níveis de teste (AD)?\n1. Falhas no comportamento do sistema quando este se desvia das necessidades de negócio do usuário.\n2. Falhas na comunicação entre componentes\n3. Falhas de lógica no código\n4. Falhas na implementação incorreta de regras de negócio\nA. Teste de componentes\nB. Teste de integração de componentes\nC. Teste de sistema\nD. Testes de aceite",
     options: [
       "1D, 2B, 3A, 4C",
       "1D, 2B, 3C, 4A",
@@ -13120,7 +13121,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1014, chapter: 2, chapterName: "Ciclo de Vida", difficulty: "K2", points: 1,
-    question: "Set A · Questão 14 — Você está testando uma história de usuário com três critérios de aceite: AC1, AC2 e AC3. O AC1 é coberto pelo caso de teste TC1, o AC2 pelo TC2 e o AC3 pelo TC3. O histórico de execução dos testes mostra três execuções em três versões consecutivas do software, conforme descrito a seguir: Execução 1 Execução 2 Execução 3 TC1 (1) Falhou (4) Aprovado (7) Aprovado TC2 (2) Aprovado (5) Falhou (8) Aprovado TC3 (3) Falhou (6) Falhou (9) Aprovado Os testes são repetidos assim que você for informado de que todos os resultados foram satisfatórios. Os defeitos encontrados durante o teste foram corrigidos e uma nova versão do software foi disponibilizada. Quais dos testes acima são executados como testes de regressão?",
+    question: "Set A · Questão 14 — Você está testando uma história de usuário com três critérios de aceite: AC1, AC2 e\nAC3. O AC1 é coberto pelo caso de teste TC1, o AC2 pelo TC2 e o AC3 pelo\nTC3. O histórico de execução dos testes mostra três execuções em três versões consecutivas do software, conforme descrito a seguir: Execução 1 Execução 2 Execução 3 TC1 (1) Falhou (4) Aprovado (7) Aprovado TC2 (2) Aprovado (5) Falhou (8) Aprovado TC3 (3) Falhou (6) Falhou (9) Aprovado Os testes são repetidos assim que você for informado de que todos os resultados foram satisfatórios. Os defeitos encontrados durante o teste foram corrigidos e uma nova versão do software foi disponibilizada.\nQuais dos testes acima são executados como testes de regressão?",
     options: [
       "Apenas 4, 7, 8, 9",
       "Apenas 5, 7",
@@ -13174,7 +13175,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1017, chapter: 3, chapterName: "Teste Estático", difficulty: "K2", points: 1,
-    question: "Set A · Questão 17 — As avaliações utilizadas na sua organização possuem os seguintes atributos: • Existe a função de um escriba. • O principal objetivo é avaliar a qualidade. • A reunião é conduzida pelo autor do produto do trabalho. • Existe preparação individual. • É produzido um relatório de revisão. Qual dos seguintes tipos de avaliação é MAIS provável de ser usado?",
+    question: "Set A · Questão 17 — As avaliações utilizadas na sua organização possuem os seguintes atributos:\n• Existe a função de um escriba.\n• O principal objetivo é avaliar a qualidade.\n• A reunião é conduzida pelo autor do produto do trabalho.\n• Existe preparação individual.\n• É produzido um relatório de revisão.\nQual dos seguintes tipos de avaliação é MAIS provável de ser usado?",
     options: [
       "Revisão informal",
       "Passo a passo",
@@ -13228,7 +13229,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1020, chapter: 4, chapterName: "Análise e Modelagem", difficulty: "K3", points: 1,
-    question: "Set A · Questão 20 — Você está testando um formulário simplificado de busca de apartamentos que possui apenas dois critérios de busca: • andar (com três opções possíveis: térreo; primeiro andar; segundo andar ou andar superior) • Tipo de jardim (com três opções possíveis: sem jardim; jardim pequeno; jardim grande) Cada apartamento no térreo possui jardim, enquanto os apartamentos nos andares superiores não. O formulário possui um mecanismo de validação integrado que impede o uso de critérios de busca que violem essa regra. Cada teste possui dois valores de entrada: andar e tipo de jardim. Você deseja aplicar o particionamento de equivalência (EP) para abranger cada andar e cada tipo de jardim em seus testes. Qual é o número mínimo de casos de teste para atingir 100% de cobertura de EP para partições válidas?",
+    question: "Set A · Questão 20 — Você está testando um formulário simplificado de busca de apartamentos que possui apenas dois critérios de busca:\n• andar (com três opções possíveis: térreo; primeiro andar; segundo andar ou andar superior)\n• Tipo de jardim (com três opções possíveis: sem jardim; jardim pequeno; jardim grande) Cada apartamento no térreo possui jardim, enquanto os apartamentos nos andares superiores não. O formulário possui um mecanismo de validação integrado que impede o uso de critérios de busca que violem essa regra. Cada teste possui dois valores de entrada: andar e tipo de jardim. Você deseja aplicar o particionamento de equivalência (EP) para abranger cada andar e cada tipo de jardim em seus testes.\nQual é o número mínimo de casos de teste para atingir 100% de cobertura de EP para partições válidas?",
     options: [
       "3",
       "4",
@@ -13246,7 +13247,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1021, chapter: 4, chapterName: "Análise e Modelagem", difficulty: "K3", points: 1,
-    question: "Set A · Questão 21 — Você está testando um sistema que calcula a nota final do curso para um determinado aluno. A nota final é atribuída com base no resultado final , de acordo com as seguintes regras: • 0 a 50 pontos: reprovado • 51 a 60 pontos: razoável • 61 a 70 pontos: satisfatório • 71 a 80 pontos: bom • 81 a 90 pontos: muito bom • 91 a 100 pontos: excelente Você preparou o seguinte conjunto de casos de teste: Resultado Nota Final TC1 91 excelente TC2 50 fracassado TC3 81 muito bom TC4 60 justo TC5 70 satisfatório TC6 80 bom da análise de valor limite (BVA) de dois valores para o resultado final? Isso é alcançado com os casos de teste existentes?",
+    question: "Set A · Questão 21 — Você está testando um sistema que calcula a nota final do curso para um determinado aluno. A nota final é atribuída com base no resultado final , de acordo com as seguintes regras:\n• 0 a 50 pontos: reprovado\n• 51 a 60 pontos: razoável\n• 61 a 70 pontos: satisfatório\n• 71 a 80 pontos: bom\n• 81 a 90 pontos: muito bom\n• 91 a 100 pontos: excelente Você preparou o seguinte conjunto de casos de teste: Resultado Nota Final TC1 91 excelente TC2 50 fracassado TC3 81 muito bom TC4 60 justo TC5 70 satisfatório TC6 80 bom da análise de valor limite (BVA) de dois valores para o resultado final? Isso é alcançado com os casos de teste existentes?",
     options: [
       "50%",
       "60%",
@@ -13264,7 +13265,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1022, chapter: 4, chapterName: "Análise e Modelagem", difficulty: "K3", points: 1,
-    question: "Set A · Questão 22 — Sua loja favorita de aluguel de bicicletas acaba de implementar um novo sistema de Gestão de Relacionamento com o Cliente e pediu a você, um de seus clientes mais fiéis, para testá-lo. As funcionalidades implementadas são as seguintes: • Qualquer pessoa pode alugar uma bicicleta, mas os membros recebem um desconto de 20%. • No entanto, se o prazo de devolução for perdido, o desconto não estará mais disponível. • Após 15 aluguéis, os membros ganham um presente: uma camiseta. A tabela de decisão que descreve as funcionalidades implementadas tem a seguinte aparência: Condições R1 R2 R3 R4 R5 R6 R7 R8 Ser membro T T T T F F F F Prazo não cumprido T F T F T F F T 15º aluguel F F T T F F T T Ações 20% de desconto X X Camiseta de presente X X X Com base APENAS na descrição das funcionalidades do sistema de Gestão de Relacionamento com o Cliente (CRM) , qual das regras acima descreve uma situação impossível?",
+    question: "Set A · Questão 22 — Sua loja favorita de aluguel de bicicletas acaba de implementar um novo sistema de Gestão de Relacionamento com o Cliente e pediu a você, um de seus clientes mais fiéis, para testá-lo. As funcionalidades implementadas são as seguintes:\n• Qualquer pessoa pode alugar uma bicicleta, mas os membros recebem um desconto de 20%.\n• No entanto, se o prazo de devolução for perdido, o desconto não estará mais disponível.\n• Após 15 aluguéis, os membros ganham um presente: uma camiseta. A tabela de decisão que descreve as funcionalidades implementadas tem a seguinte aparência: Condições R1 R2 R3 R4 R5 R6 R7 R8 Ser membro T T T T F F F F Prazo não cumprido T F T F T F F T 15º aluguel F F T T F F T T Ações 20% de desconto X X Camiseta de presente X X X Com base APENAS na descrição das funcionalidades do sistema de Gestão de Relacionamento com o Cliente (CRM) , qual das regras acima descreve uma situação impossível?",
     options: [
       "R4",
       "R2",
@@ -13390,7 +13391,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1029, chapter: 4, chapterName: "Análise e Modelagem", difficulty: "K3", points: 1,
-    question: "Set A · Questão 29 — Considere a seguinte história de usuário: Como editor Quero revisar o conteúdo antes de ser publicado. para que eu possa garantir que a gramática esteja correta. e seus critérios de aceite: • O usuário pode fazer login no sistema de gerenciamento de conteúdo com a função de \"Editor\". • O editor pode visualizar páginas de conteúdo existentes. • O editor pode editar o conteúdo da página. • O editor pode adicionar comentários de marcação. • O editor pode salvar as alterações. • O editor pode reatribuir a função de \"proprietário do conteúdo\" para fazer atualizações. Qual das seguintes opções é o MELHOR exemplo de um teste ATDD para esta história de usuário?",
+    question: "Set A · Questão 29 — Considere a seguinte história de usuário: Como editor Quero revisar o conteúdo antes de ser publicado. para que eu possa garantir que a gramática esteja correta. e seus critérios de aceite:\n• O usuário pode fazer login no sistema de gerenciamento de conteúdo com a função de \"Editor\".\n• O editor pode visualizar páginas de conteúdo existentes.\n• O editor pode editar o conteúdo da página.\n• O editor pode adicionar comentários de marcação.\n• O editor pode salvar as alterações.\n• O editor pode reatribuir a função de \"proprietário do conteúdo\" para fazer atualizações.\nQual das seguintes opções é o MELHOR exemplo de um teste ATDD para esta história de usuário?",
     options: [
       "Teste se o editor consegue salvar o documento após editar o conteúdo da página.",
       "Teste se o proprietário do conteúdo consegue iniciar sessão e fazer atualizações no conteúdo.",
@@ -13446,7 +13447,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1032, chapter: 5, chapterName: "Gerenciamento", difficulty: "K3", points: 1,
-    question: "Set A · Questão 32 — Sua equipe utiliza a técnica de estimativa de três pontos para estimar o esforço de teste necessário para um novo recurso de alto risco. As seguintes estimativas foram feitas: • Estimativa mais otimista: 2 horas-pessoa • Estimativa mais provável: 11 horas-pessoa • Estimativa mais pessimista: 14 horas-pessoa Qual é a estimativa final?",
+    question: "Set A · Questão 32 — Sua equipe utiliza a técnica de estimativa de três pontos para estimar o esforço de teste necessário para um novo recurso de alto risco. As seguintes estimativas foram feitas:\n• Estimativa mais otimista: 2 horas-pessoa\n• Estimativa mais provável: 11 horas-pessoa\n• Estimativa mais pessimista: 14 horas-pessoa\nQual é a estimativa final?",
     options: [
       "9 horas - pessoa",
       "14 horas-pessoa",
@@ -13482,7 +13483,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1034, chapter: 5, chapterName: "Gerenciamento", difficulty: "K2", points: 1,
-    question: "Set A · Questão 34 — Considere as seguintes categorias de teste (1-4) e quadrantes de teste ágil (AD): 1. Testes de usabilidade 2. Teste de componentes 3. Testes funcionais 4. Testes de confiabilidade A. Quadrante de testes ágeis Q1: voltado para a tecnologia, dando suporte à equipe de desenvolvimento B. Quadrante de testes ágeis Q2: voltado para o negócio, dando suporte à equipe de desenvolvimento C. Quadrante de testes ágeis Q3: voltado para o negócio, análise crítica do produto D. Quadrante de testes ágeis Q4: tecnologia voltada para o produto, análise crítica. Como as seguintes categorias de teste se relacionam com os quadrantes de teste ágil?",
+    question: "Set A · Questão 34 — Considere as seguintes categorias de teste (1-4) e quadrantes de teste ágil (AD):\n1. Testes de usabilidade\n2. Teste de componentes\n3. Testes funcionais\n4. Testes de confiabilidade\nA. Quadrante de testes ágeis Q1: voltado para a tecnologia, dando suporte à equipe de desenvolvimento\nB. Quadrante de testes ágeis Q2: voltado para o negócio, dando suporte à equipe de desenvolvimento\nC. Quadrante de testes ágeis Q3: voltado para o negócio, análise crítica do produto\nD. Quadrante de testes ágeis Q4: tecnologia voltada para o produto, análise crítica. Como as seguintes categorias de teste se relacionam com os quadrantes de teste ágil?",
     options: [
       "1C, 2A, 3B, 4D",
       "1D, 2A, 3C, 4B",
@@ -13500,7 +13501,7 @@ const OFFICIAL_CTFL_A = [
   },
   {
     id: 1035, chapter: 5, chapterName: "Gerenciamento", difficulty: "K2", points: 1,
-    question: "Set A · Questão 35 — Durante a análise de risco, o seguinte risco foi identificado e avaliado: • Risco: O tempo de resposta é muito longo para gerar um relatório. • Probabilidade de risco: média; impacto do risco: alto • Resposta ao risco: o Uma equipe de testes independente realiza testes de eficiência de desempenho durante os testes do sistema. o Uma amostra selecionada de usuários finais realiza testes alfa e beta antes do lançamento. Que medidas se propõem tomar em resposta a este risco analisado?",
+    question: "Set A · Questão 35 — Durante a análise de risco, o seguinte risco foi identificado e avaliado:\n• Risco: O tempo de resposta é muito longo para gerar um relatório.\n• Probabilidade de risco: média; impacto do risco: alto\n• Resposta ao risco: o Uma equipe de testes independente realiza testes de eficiência de desempenho durante os testes do sistema. o Uma amostra selecionada de usuários finais realiza testes alfa e beta antes do lançamento. Que medidas se propõem tomar em resposta a este risco analisado?",
     options: [
       "aceite do risco",
       "Plano de contingência",
@@ -13899,7 +13900,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2017, chapter: 3, chapterName: "Teste Estático", difficulty: "K2", points: 1,
-    question: "Set B · Questão 17 — Dadas as seguintes descrições de tarefas: 1. As características de qualidade a serem avaliadas e os critérios de saída são selecionados. 2. Todos têm acesso ao produto do trabalho. 3. Anomalias são identificadas no produto do trabalho. 4. As anomalias são discutidas. E as seguintes atividades de revisão A. Revisão individual B. Início da revisão C. Planejamento D. Comunicação e análise Qual das seguintes opções MELHOR corresponde às descrições das tarefas e atividades?",
+    question: "Set B · Questão 17 — Dadas as seguintes descrições de tarefas:\n1. As características de qualidade a serem avaliadas e os critérios de saída são selecionados.\n2. Todos têm acesso ao produto do trabalho.\n3. Anomalias são identificadas no produto do trabalho.\n4. As anomalias são discutidas. E as seguintes atividades de revisão\nA. Revisão individual\nB. Início da revisão\nC. Planejamento\nD. Comunicação e análise\nQual das seguintes opções MELHOR corresponde às descrições das tarefas e atividades?",
     options: [
       "1B, 2C, 3D, 4A",
       "1B, 2D, 3C, 4A",
@@ -13917,7 +13918,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2018, chapter: 3, chapterName: "Teste Estático", difficulty: "K1", points: 1,
-    question: "Set B · Questão 18 — Considerando os seguintes papéis nas avaliações: 1. Escriba 2. Líder da revisão 3. Facilitador 4. Gerente E as seguintes responsabilidades nas avaliações : A. Garante o bom funcionamento das reuniões de avaliação e a criação de um ambiente seguro para a avaliação. B. Informações de revisão de registros, como decisões e novas anomalias encontradas durante a reunião de revisão. C. Decide o que deve ser analisado e fornece recursos, como pessoal e tempo para a análise. D. Assume a responsabilidade geral pela revisão, incluindo a organização de quando e onde ela ocorrerá. Qual das seguintes opções MELHOR descreve as funções e responsabilidades?",
+    question: "Set B · Questão 18 — Considerando os seguintes papéis nas avaliações:\n1. Escriba\n2. Líder da revisão\n3. Facilitador\n4. Gerente E as seguintes responsabilidades nas avaliações :\nA. Garante o bom funcionamento das reuniões de avaliação e a criação de um ambiente seguro para a avaliação.\nB. Informações de revisão de registros, como decisões e novas anomalias encontradas durante a reunião de revisão.\nC. Decide o que deve ser analisado e fornece recursos, como pessoal e tempo para a análise.\nD. Assume a responsabilidade geral pela revisão, incluindo a organização de quando e onde ela ocorrerá.\nQual das seguintes opções MELHOR descreve as funções e responsabilidades?",
     options: [
       "1A, 2B, 3D, 4C",
       "1A, 2C, 3B, 4D",
@@ -13989,7 +13990,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2022, chapter: 4, chapterName: "Análise e Modelagem", difficulty: "K3", points: 1,
-    question: "Set B · Questão 22 — A tabela de decisão a seguir contém as regras para determinar o risco de aterosclerose. Regra 1 Regra 2 Regra 3 Regra 4 Regra 5 Condições Colesterol (mg/dl) ≤124 ≤ 124 125 – 200 125 – 200 ≥ 201 Pressão arterial (mm Hg) ≤ 140 > 140 ≤ 140 > 140 – Ação Nível de risco muito baixo baixo médio alto muito alto Você elaborou os casos de teste com os seguintes dados de entrada: TC1 : Colesterol = 125 mg/dl Pressão arterial = 141 mmHg TC2 : Colesterol = 200 mg/dl Pressão arterial = 201 mmHg TC3 : Colesterol = 124 mg/dl Pressão arterial = 201 mmHg TC4 : Colesterol = 109 mg/dl Pressão arterial = 200 mmHg TC5: Colesterol = 201 mg/dl Pressão arterial = 140 mmHg Qual é a cobertura da tabela de decisão alcançada por esses casos de teste?",
+    question: "Set B · Questão 22 — A tabela de decisão a seguir contém as regras para determinar o risco de aterosclerose. Regra 1 Regra 2 Regra 3 Regra 4 Regra 5 Condições Colesterol (mg/dl) ≤124 ≤ 124 125 – 200 125 – 200 ≥ 201 Pressão arterial (mm Hg) ≤ 140 > 140 ≤ 140 > 140 – Ação Nível de risco muito baixo baixo médio alto muito alto Você elaborou os casos de teste com os seguintes dados de entrada:\nTC1 : Colesterol = 125 mg/dl Pressão arterial = 141 mmHg\nTC2 : Colesterol = 200 mg/dl Pressão arterial = 201 mmHg\nTC3 : Colesterol = 124 mg/dl Pressão arterial = 201 mmHg\nTC4 : Colesterol = 109 mg/dl Pressão arterial = 200 mmHg\nTC5: Colesterol = 201 mg/dl Pressão arterial = 140 mmHg\nQual é a cobertura da tabela de decisão alcançada por esses casos de teste?",
     options: [
       "40%",
       "60%",
@@ -14153,7 +14154,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2031, chapter: 5, chapterName: "Gerenciamento", difficulty: "K3", points: 1,
-    question: "Set B · Questão 31 — Você deseja estimar o esforço de teste para o novo projeto usando estimativas baseadas em proporções. Você calcula a proporção entre o esforço de teste e o esforço de desenvolvimento usando dados médios de esforço de desenvolvimento e de teste de quatro projetos históricos semelhantes ao novo. A tabela mostra esses dados históricos. Projeto Esforço de desenvolvimento ($) Esforço de teste ($) P1 800.000 40.000 P2 1.200.000 130.000 P3 600.000 70.000 P4 1.000.000 120.000 O esforço estimado de desenvolvimento para o novo projeto é de US$ 800.000. Qual é a sua estimativa do esforço de teste neste projeto?",
+    question: "Set B · Questão 31 — Você deseja estimar o esforço de teste para o novo projeto usando estimativas baseadas em proporções. Você calcula a proporção entre o esforço de teste e o esforço de desenvolvimento usando dados médios de esforço de desenvolvimento e de teste de quatro projetos históricos semelhantes ao novo. A tabela mostra esses dados históricos. Projeto Esforço de desenvolvimento ($) Esforço de teste ($)\nP1 800.000 40.000\nP2 1.200.000 130.000\nP3 600.000 70.000\nP4 1.000.000 120.000 O esforço estimado de desenvolvimento para o novo projeto é de US$ 800.000.\nQual é a sua estimativa do esforço de teste neste projeto?",
     options: [
       "$ 40.000",
       "US$ 80.000",
@@ -14171,7 +14172,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2032, chapter: 5, chapterName: "Gerenciamento", difficulty: "K3", points: 1,
-    question: "Set B · Questão 32 — Você está testando um aplicativo web que permite aos usuários PESQUISAR produtos, VISUALIZAR detalhes do produto, ADICIONAR produtos a um carrinho de compras e FAZER UM PEDIDO. Você preparou os seguintes sete casos de teste, e deseja executar todos eles. Os testes devem ser executados na melhor ordem, com base na prioridade de cada um. Teste Prioridade ( 1 = prioridade mais alta) TC1 BUSCAR produto A 4 TC2 BUSCAR produto B 4 TC3 VER detalhes do produto 3 TC4 VER detalhes do produto B 2 TC5 Adicione o produto A ao carrinho de compras. 3 TC6 Adicione o produto B ao carrinho de compras. 1 TC7 Faça um pedido 5 Você também identificou as seguintes dependências lógicas entre os casos de teste: • A funcionalidade de BUSCA deve ser testada antes que a funcionalidade de VISUALIZAÇÃO possa ser testada. • A funcionalidade de VISUALIZAÇÃO deve ser testada antes da funcionalidade de ADIÇÃO. • A funcionalidade ADICIONAR deve ser testada antes da funcionalidade PEDIR. Qual caso de teste deve ser executado como o quarto?",
+    question: "Set B · Questão 32 — Você está testando um aplicativo web que permite aos usuários PESQUISAR produtos, VISUALIZAR detalhes do produto, ADICIONAR produtos a um carrinho de compras e FAZER UM PEDIDO. Você preparou os seguintes sete casos de teste, e deseja executar todos eles. Os testes devem ser executados na melhor ordem, com base na prioridade de cada um. Teste Prioridade ( 1 = prioridade mais alta) TC1 BUSCAR produto A 4 TC2 BUSCAR produto B 4 TC3 VER detalhes do produto 3 TC4 VER detalhes do produto B 2 TC5 Adicione o produto A ao carrinho de compras. 3 TC6 Adicione o produto B ao carrinho de compras. 1 TC7 Faça um pedido 5 Você também identificou as seguintes dependências lógicas entre os casos de teste:\n• A funcionalidade de BUSCA deve ser testada antes que a funcionalidade de VISUALIZAÇÃO possa ser testada.\n• A funcionalidade de VISUALIZAÇÃO deve ser testada antes da funcionalidade de ADIÇÃO.\n• A funcionalidade ADICIONAR deve ser testada antes da funcionalidade PEDIR.\nQual caso de teste deve ser executado como o quarto?",
     options: [
       "TC3",
       "TC1",
@@ -14207,7 +14208,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2034, chapter: 5, chapterName: "Gerenciamento", difficulty: "K2", points: 1,
-    question: "Set B · Questão 34 — Considerando os seguintes riscos: 1. A implementação ineficaz do loop causa respostas longas do sistema. 2. Os consumidores mudam suas preferências. 3. Inundação da sala de servidores 4. Pacientes acima de uma certa idade recebem relatórios imprecisos. E as seguintes atividades de mitigação: A. aceite do risco B. Testando a eficiência do desempenho C. Utilizando a análise de valores limite como técnica de teste. D. Transferência de risco Qual das seguintes opções MELHOR relaciona os riscos com as atividades de mitigação?",
+    question: "Set B · Questão 34 — Considerando os seguintes riscos:\n1. A implementação ineficaz do loop causa respostas longas do sistema.\n2. Os consumidores mudam suas preferências.\n3. Inundação da sala de servidores\n4. Pacientes acima de uma certa idade recebem relatórios imprecisos. E as seguintes atividades de mitigação: A. aceite do risco\nB. Testando a eficiência do desempenho\nC. Utilizando a análise de valores limite como técnica de teste.\nD. Transferência de risco\nQual das seguintes opções MELHOR relaciona os riscos com as atividades de mitigação?",
     options: [
       "1C , 2D , 3A , 4B",
       "1B , 2D , 3A , 4C",
@@ -14279,7 +14280,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2038, chapter: 5, chapterName: "Gerenciamento", difficulty: "K3", points: 1,
-    question: "Set B · Questão 38 — Você está testando uma função de ordenação que recebe um conjunto de números como entrada e retorna o mesmo conjunto de números ordenados em ordem crescente. O log da execução do teste é semelhante ao seguinte. Configuração do ambiente: função de classificação versão 2.002.2182, conjunto de casos de teste: TCS- 3, número de TCs: 5 ID da execução do teste: 736 Início 12:43:21.003 12:43:21.003 Execução TC1. Entrada: 3 Saída: 3 Resultado: aprovado 12:43:21.003 Execução TC2. Entrada: 3 11 6 5 Saída: 3 5 6 11 Resultado: aprovado 12:43:21.004 Execução TC3. Entrada: 8 7 3 7 1 Saída: 1 3 7 8 Resultado: reprovado 12:43:21.005 Execução TC4. Entrada: -2 -2 -2 -3 -3 Saída: -3 -2 Resultado: falha 12:43:21.005 Execução TC5. Entrada: 0 -2 0 3 4 4 Saída: -2 0 3 4 Resultado: falha Fim 12:43:21.005 Tempo total do ciclo de teste: 0:00:00.002 Qual das seguintes opções fornece a MELHOR descrição da falha que pode ser usada em um relatório de defeitos?",
+    question: "Set B · Questão 38 — Você está testando uma função de ordenação que recebe um conjunto de números como entrada e retorna o mesmo conjunto de números ordenados em ordem crescente. O log da execução do teste é semelhante ao seguinte. Configuração do ambiente: função de classificação versão 2.002.2182, conjunto de casos de teste: TCS- 3, número de TCs: 5 ID da execução do teste: 736 Início 12:43:21.003 12:43:21.003 Execução\nTC1. Entrada: 3 Saída: 3 Resultado: aprovado 12:43:21.003 Execução\nTC2. Entrada: 3 11 6 5 Saída: 3 5 6 11 Resultado: aprovado 12:43:21.004 Execução\nTC3. Entrada: 8 7 3 7 1 Saída: 1 3 7 8 Resultado: reprovado 12:43:21.005 Execução\nTC4. Entrada: -2 -2 -2 -3 -3 Saída: -3 -2 Resultado: falha 12:43:21.005 Execução\nTC5. Entrada: 0 -2 0 3 4 4 Saída: -2 0 3 4 Resultado: falha Fim 12:43:21.005 Tempo total do ciclo de teste: 0:00:00.002\nQual das seguintes opções fornece a MELHOR descrição da falha que pode ser usada em um relatório de defeitos?",
     options: [
       "O sistema não consegue ordenar vários conjuntos de números. Referência: TC3, TC4, TC5.",
       "O sistema parece ignorar duplicados durante a classificação. Referência: TC3, TC4, TC5.",
@@ -14297,7 +14298,7 @@ const OFFICIAL_CTFL_B = [
   },
   {
     id: 2039, chapter: 6, chapterName: "Ferramentas", difficulty: "K2", points: 1,
-    question: "Set B · Questão 39 — Dadas as seguintes descrições: 1. Acompanhamento do fluxo de trabalho de suporte 2. Facilitar a comunicação 3. Máquinas virtuais 4. Avaliações de suporte E as seguintes categorias de ferramentas de teste: A. Ferramentas de teste estático B. Ferramentas que suportam escalabilidade e padronização de implantação C. Ferramentas DevOps D. Ferramentas de colaboração Qual das seguintes opções MELHOR corresponde às descrições e categorias?",
+    question: "Set B · Questão 39 — Dadas as seguintes descrições:\n1. Acompanhamento do fluxo de trabalho de suporte\n2. Facilitar a comunicação\n3. Máquinas virtuais\n4. Avaliações de suporte E as seguintes categorias de ferramentas de teste:\nA. Ferramentas de teste estático\nB. Ferramentas que suportam escalabilidade e padronização de implantação\nC. Ferramentas DevOps\nD. Ferramentas de colaboração\nQual das seguintes opções MELHOR corresponde às descrições e categorias?",
     options: [
       "1A, 2B, 3C, 4D",
       "1B, 2D, 3C, 4A",
@@ -14464,7 +14465,7 @@ const OFFICIAL_CTFL_EXTRA = [
   },
   {
     id: 3008, chapter: 2, chapterName: "Ciclo de Vida", difficulty: "K2", points: 1,
-    question: "Extra oficial A8 — Quais das seguintes opções representam vantagens do DevOps? i. Lançamento de produtos mais rápido e tempo de chegada ao mercado mais curto. ii. Aumenta a necessidade de testes manuais repetitivos. iii. Disponibilidade constante de software executável iv. Redução no número de testes de regressão associados à refatoração de código. v. Configurar a estrutura de automação de testes é barato, já que tudo é automatizado.",
+    question: "Extra oficial A8 — Quais das seguintes opções representam vantagens do DevOps?\ni. Lançamento de produtos mais rápido e tempo de chegada ao mercado mais curto.\nii. Aumenta a necessidade de testes manuais repetitivos.\niii. Disponibilidade constante de software executável\niv. Redução no número de testes de regressão associados à refatoração de código.\nv. Configurar a estrutura de automação de testes é barato, já que tudo é automatizado.",
     options: [
       "i, ii, iv são vantagens",
       "iii, v são vantagens",
@@ -14518,7 +14519,7 @@ const OFFICIAL_CTFL_EXTRA = [
   },
   {
     id: 3011, chapter: 3, chapterName: "Teste Estático", difficulty: "K1", points: 1,
-    question: "Extra oficial A11 — A seguir, apresentamos uma lista dos produtos de trabalho gerados no SDLC (Ciclo de Vida de Desenvolvimento de Software) . i. Requisitos de negócios ii. Agendar iii. Orçamento de teste iv. Código executável de terceiros v. Histórias de usuário e seus critérios de aceite Quais deles podem ser revisados?",
+    question: "Extra oficial A11 — A seguir, apresentamos uma lista dos produtos de trabalho gerados no SDLC (Ciclo de Vida de Desenvolvimento de Software) .\ni. Requisitos de negócios\nii. Agendar\niii. Orçamento de teste\niv. Código executável de terceiros\nv. Histórias de usuário e seus critérios de aceite\nQuais deles podem ser revisados?",
     options: [
       "Os itens i e iv podem ser revisados.",
       "Os itens i, ii, iii e iv podem ser revisados.",
@@ -14536,7 +14537,7 @@ const OFFICIAL_CTFL_EXTRA = [
   },
   {
     id: 3012, chapter: 3, chapterName: "Teste Estático", difficulty: "K2", points: 1,
-    question: "Extra oficial A12 — Decida quais das seguintes afirmações (iv) são verdadeiras para testes estáticos. i. Com esse teste, é mais fácil identificar comportamentos externos anormais. ii. Discrepâncias em relação a um padrão de codificação são mais fáceis de encontrar com este teste. iii. Ele identifica falhas causadas por defeitos durante a execução do software. iv. O objetivo do teste é identificar defeitos o mais cedo possível. v. A falta de cobertura para requisitos críticos de segurança é mais fácil de identificar e corrigir.",
+    question: "Extra oficial A12 — Decida quais das seguintes afirmações (iv) são verdadeiras para testes estáticos.\ni. Com esse teste, é mais fácil identificar comportamentos externos anormais.\nii. Discrepâncias em relação a um padrão de codificação são mais fáceis de encontrar com este teste.\niii. Ele identifica falhas causadas por defeitos durante a execução do software.\niv. O objetivo do teste é identificar defeitos o mais cedo possível.\nv. A falta de cobertura para requisitos críticos de segurança é mais fácil de identificar e corrigir.",
     options: [
       "i, iv, v são verdadeiros para testes estáticos.",
       "i, iii e iv são verdadeiros para testes estáticos.",
@@ -14590,7 +14591,7 @@ const OFFICIAL_CTFL_EXTRA = [
   },
   {
     id: 3015, chapter: 4, chapterName: "Análise e Modelagem", difficulty: "K3", points: 1,
-    question: "Extra oficial A15 — Um sistema de armazenamento de vinho utiliza um dispositivo de controle que mede a temperatura T da adega (medida em °C, arredondada para o grau mais próximo) e alerta o usuário caso ela se desvie do valor ideal de 12, de acordo com as seguintes regras: • Se T = 12, o sistema indica \"temperatura ideal\". • Se T < 12, o sistema diz: \"a temperatura está muito baixa!\" • Se T > 12, o sistema diz: \"a temperatura está muito alta!\" Deseja-se utilizar a análise de valor de contorno (BVA) de 3 pontos para verificar o comportamento do dispositivo de controle. Uma entrada de teste é a temperatura em °C fornecida pelo dispositivo. Qual é o conjunto MÍNIMO de entradas de teste que atinge 100% da cobertura desejada?",
+    question: "Extra oficial A15 — Um sistema de armazenamento de vinho utiliza um dispositivo de controle que mede a temperatura T da adega (medida em °C, arredondada para o grau mais próximo) e alerta o usuário caso ela se desvie do valor ideal de 12, de acordo com as seguintes regras:\n• Se T = 12, o sistema indica \"temperatura ideal\".\n• Se T < 12, o sistema diz: \"a temperatura está muito baixa!\"\n• Se T > 12, o sistema diz: \"a temperatura está muito alta!\" Deseja-se utilizar a análise de valor de contorno (BVA) de 3 pontos para verificar o comportamento do dispositivo de controle. Uma entrada de teste é a temperatura em °C fornecida pelo dispositivo.\nQual é o conjunto MÍNIMO de entradas de teste que atinge 100% da cobertura desejada?",
     options: [
       "11, 12, 13",
       "10, 12, 14",
@@ -14734,7 +14735,7 @@ const OFFICIAL_CTFL_EXTRA = [
   },
   {
     id: 3023, chapter: 5, chapterName: "Gerenciamento", difficulty: "K2", points: 1,
-    question: "Extra oficial A23 — A lista a seguir contém os riscos identificados para o desenvolvimento de um novo produto de software: i. A gerência realoca dois testadores experientes para outro projeto. ii. O sistema não está em conformidade com os padrões de segurança. iii. O tempo de resposta do sistema excede os requisitos do usuário. iv. Os stakeholders têm expectativas imprecisas. v. Pessoas com deficiência têm problemas ao usar o sistema. Quais deles representam riscos do projeto?",
+    question: "Extra oficial A23 — A lista a seguir contém os riscos identificados para o desenvolvimento de um novo produto de software:\ni. A gerência realoca dois testadores experientes para outro projeto.\nii. O sistema não está em conformidade com os padrões de segurança.\niii. O tempo de resposta do sistema excede os requisitos do usuário.\niv. Os stakeholders têm expectativas imprecisas.\nv. Pessoas com deficiência têm problemas ao usar o sistema.\nQuais deles representam riscos do projeto?",
     options: [
       "i e iv são riscos do projeto",
       "iv e v são riscos do projeto",
@@ -15599,7 +15600,7 @@ const CTFL_OWN = [
   },
   {
     id: 44, chapter: 5, chapterName: "Gerenciamento", difficulty: "K3", points: 1,
-    question: "Você estima o esforço de teste de um novo projeto por uma métrica baseada em proporções. Dois projetos históricos semelhantes tiveram: P1 — desenvolvimento R$ 600.000 e teste R$ 150.000; P2 — desenvolvimento R$ 1.000.000 e teste R$ 250.000. O esforço de desenvolvimento estimado para o novo projeto é de R$ 800.000. Qual é a estimativa do esforço de teste?",
+    question: "Você estima o esforço de teste de um novo projeto por uma métrica baseada em proporções. Dois projetos históricos semelhantes tiveram:\nP1 — desenvolvimento R$ 600.000 e teste R$ 150.000;\nP2 — desenvolvimento R$ 1.000.000 e teste R$ 250.000. O esforço de desenvolvimento estimado para o novo projeto é de R$ 800.000.\nQual é a estimativa do esforço de teste?",
     options: [
       "R$ 150.000",
       "R$ 200.000",

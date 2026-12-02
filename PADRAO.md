@@ -118,6 +118,9 @@ Regras:
 4. `difficulty` é o nível K do objetivo de aprendizagem e tem que bater com o K escrito em `reference`
 5. `points`: 1 no CTFL; nas provas avançadas, o peso oficial (K2=1, K3=2, K4=3)
 6. `chapterName` igual em todas as questões do mesmo capítulo
+7. Enunciado com lista, tabela ou casos de teste usa `
+` para separar os itens — o `.question-text`
+   é renderizado com `white-space: pre-line`. Enunciado corrido de parágrafo único não leva quebra
 
 ### Faixas de id (por certificação)
 
