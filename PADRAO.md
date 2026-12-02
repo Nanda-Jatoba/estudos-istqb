@@ -88,9 +88,6 @@ Regras de conteúdo:
 3. `chapter-num` traz **questões e pontos** do capítulo na prova. **Não** colocar tempo estimado por capítulo
 4. **Sem selos K2/K3/K4** no corpo do guia; o nível K fica nas questões e na ficha do exame
 5. Comparações com outra certificação: no máximo com o CTFL, e só quando ajudar
-7. **Espaçamento padrão**: 28px entre blocos (sumário, páginas de apoio e primeiro capítulo)
-   e 56px na troca de capítulo. Sumário e páginas de apoio usam `background: var(--bg)` com
-   borda — sem superfície visível o bloco vira uma faixa vazia no modo escuro
 6. Blocos disponíveis: `.card` + `.card-title` + `.card-list`, `.key-row`/`.key-label`/`.key-val`, `.tip-box`, `.pros-cons`, `.grid-3`, `.approach-card`, `.layer-row`, `.env-step`. Reaproveite esses — não invente classe nova sem necessidade
 
 ---
