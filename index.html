@@ -638,6 +638,13 @@
     margin: 28px 0 12px;
   }
 
+  /* cards soltos em sequência dentro de um capítulo não podem ficar colados */
+  .section > .card + .card,
+  .section > .pros-cons + .card,
+  .section > .tip-box + .card,
+  .section > .card + .tip-box,
+  .section > .card + .pros-cons { margin-top: 12px; }
+
   .acronyms-section-title:first-of-type {
     margin-top: 0;
   }
