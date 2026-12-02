@@ -130,7 +130,7 @@ Id é identidade permanente: o progresso do usuário é salvo por id. **Nunca re
 
 ### Tamanho do banco
 
-O banco de treino (`banco.own`) deve ter **o dobro da distribuição oficial por capítulo**. Assim o Modo Simulado monta duas provas completas sem repetir questão.
+O banco de treino (`banco.own`) deve ter **no mínimo o dobro da distribuição oficial por capítulo** — em todos os capítulos. Assim o Modo Simulado monta pelo menos duas provas completas sem repetir questão.
 
 Exemplo CTFL — prova oficial 8/6/4/11/9/2 → banco próprio 16/12/8/22/18/4 = 80 questões.
 

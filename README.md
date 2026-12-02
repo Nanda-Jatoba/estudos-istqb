@@ -38,7 +38,7 @@ ISTQB® é marca registrada do International Software Testing Qualifications Boa
 Este material é **independente, não oficial e não credenciado**, sem vínculo com essas organizações.
 
 As questões dos exames de amostra são © ISTQB®, em tradução do BSTQB®, reproduzidas aqui para estudo, sem fins comerciais e com a fonte citada. Os PDFs originais estão disponíveis em [bstqb.qa](https://bstqb.qa/material-de-apoio-ao-estudo).
-As demais questões, os guias e os textos foram escritos a partir dos syllabi oficiais.
+As demais questões, os guias e os textos foram escritos a partir dos syllabus oficiais.
 
 ## Autoria
 
