@@ -1,6 +1,6 @@
 # Portal de Estudos ISTQB
 
-Guias de estudo e simulados para três certificações do ISTQB, em português, numa única página que funciona offline.
+Guias de estudo e simulados para quatro certificações do ISTQB, em português, numa única página que funciona offline.
 
 **🔗 Acesse: https://nanda-jatoba.github.io/estudos-istqb/**
 
@@ -11,6 +11,7 @@ Guias de estudo e simulados para três certificações do ISTQB, em português, 
 | **CTFL 4.0** — Foundation Level | 6 capítulos do syllabus, glossário e ficha do exame | 160 questões (106 oficiais: Sets A e B + 26 adicionais) |
 | **CTAL-AT 2.0** — Agile Tester | 6 capítulos do syllabus, glossário e ficha do exame | 150 questões (40 oficiais do Set A) |
 | **CTAL-TAE 2.0** — Test Automation Engineering | 8 capítulos do syllabus, glossário e ficha do exame | 160 questões (40 oficiais do Set A) |
+| **CT-PT 1.0** — Performance Testing | 5 capítulos do syllabus, glossário e ficha do exame | 120 questões (40 oficiais do Exame A) |
 
 A página inicial traz ainda o passo a passo da inscrição no Exame Nacional do BSTQB e como solicitar a Qualificação para Exames CTAL.
 
