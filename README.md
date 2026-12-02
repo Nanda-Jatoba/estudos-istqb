@@ -28,6 +28,10 @@ O progresso fica salvo no seu navegador (nada é enviado para lugar nenhum).
 
 Baixe o [`index.html`](index.html) e abra com duplo clique. É um arquivo único, com CSS, JavaScript e imagens embutidos — não precisa de internet nem de instalação.
 
+## Como este material é padronizado
+
+O arquivo [PADRAO.md](PADRAO.md) descreve como guia e simulado de cada certificação são montados: estrutura do arquivo, numeração das seções, formato das questões, faixas de id, tamanho do banco, extração dos exames oficiais e checklist de validação. Certificação nova segue esse documento.
+
 ## Créditos e direitos autorais
 
 ISTQB® é marca registrada do International Software Testing Qualifications Board; BSTQB® é o conselho membro brasileiro.
