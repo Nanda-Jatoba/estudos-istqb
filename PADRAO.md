@@ -81,7 +81,9 @@ Ordem fixa das partes:
 
 Regras de conteúdo:
 
-1. **Numeração como prefixo**, igual ao syllabus: `1.1 Título` — nunca `Título (1.1)`
+1. **Numeração como prefixo**, igual ao syllabus: `1.1 Título` — nunca `Título (1.1)`.
+   Bloco que não corresponde a nenhuma seção do syllabus (resumo, mnemônico, quadro comparativo)
+   usa `<h3 class="section-title complemento">`, fica sem número e ganha a barra neutra
 2. **Ordem do syllabus**, inclusive nas subseções: 3.1.1, 3.1.2, 3.1.3…
 3. `chapter-num` traz **questões e pontos** do capítulo na prova. **Não** colocar tempo estimado por capítulo
 4. **Sem selos K2/K3/K4** no corpo do guia; o nível K fica nas questões e na ficha do exame

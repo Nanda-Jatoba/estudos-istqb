@@ -264,6 +264,8 @@
     border-radius: 2px;
     display: inline-block;
   }
+  /* bloco complementar: conteúdo que não corresponde a uma seção do syllabus */
+  .section-title.complemento::before { background: var(--secondary); }
 
   .section-sub-title {
     font-size: 14px;
@@ -4197,7 +4199,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Base conceitual — o que muda no ágil</h3>
+    <h3 class="section-title complemento">Base conceitual — o que muda no ágil</h3>
     <p><strong>Os 4 valores do Manifesto Ágil (2001)</strong> — a estrutura é sempre "X <em>mais que</em> Y": o item da direita tem valor, mas o da esquerda tem mais.</p>
     <div class="grid-2">
       <div class="card">
@@ -4581,7 +4583,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Os Quadrantes de Teste — o modelo central</h3>
+    <h3 class="section-title complemento">Os Quadrantes de Teste — o modelo central</h3>
     <div class="grid-2">
       <div class="card" style="background: var(--info-soft); border-color: var(--info);">
         <p class="card-title">Q2 · Negócio · Orienta o desenvolvimento</p>
@@ -5973,7 +5975,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Projeto para Testabilidade · 3 pilares</h3>
+    <h3 class="section-title complemento">Projeto para Testabilidade · 3 pilares</h3>
     <div class="grid-3">
       <div class="card">
         <p class="card-title">Observabilidade</p>
@@ -6379,7 +6381,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Níveis de Log (memorizar)</h3>
+    <h3 class="section-title complemento">Níveis de Log (memorizar)</h3>
     <div class="log-levels">
       <div class="log-lvl lvl-fatal"><strong>Fatal</strong>Evento de erro que leva à interrupção da execução do teste</div>
       <div class="log-lvl lvl-error"><strong>Erro</strong>Condição ou interação que falha e faz o caso de teste falhar</div>
@@ -6433,7 +6435,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Duas Abordagens para Integrar Testes ao Pipeline</h3>
+    <h3 class="section-title complemento">Duas Abordagens para Integrar Testes ao Pipeline</h3>
     <div class="grid-2">
       <div class="card">
         <p class="card-title">1 · Parte da fase de implementação</p>
@@ -6456,7 +6458,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Outros Usos do Pipeline</h3>
+    <h3 class="section-title complemento">Outros Usos do Pipeline</h3>
     <ul>
       <li><strong>Conjuntos periódicos</strong> — regressão noturna para suítes longas</li>
       <li><strong>Testes não funcionais</strong> — monitorar performance e outras características de qualidade</li>
@@ -6573,7 +6575,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">O Que Registrar do TAS</h3>
+    <h3 class="section-title complemento">O Que Registrar do TAS</h3>
     <ul>
       <li>Caso em execução, com hora de início e término</li>
       <li>Status: <strong>aprovado / reprovado / inconclusivo / falha do TAS</strong> (defeito não está no SUT)</li>
@@ -6805,7 +6807,7 @@ body { overflow-x: hidden; }
   </div>
 
   <div class="section">
-    <h3 class="section-title">Três Mecanismos de Espera (memorizar)</h3>
+    <h3 class="section-title complemento">Três Mecanismos de Espera (memorizar)</h3>
     <p style="font-size: 13px; color: var(--secondary); margin-bottom: 12px; line-height: 1.6;">
       <strong>Por que existem mecanismos de espera?</strong> Quando a automação clica em um botão, a próxima ação (ex: clicar no botão da próxima tela) precisa esperar a tela carregar. Como a automação "espera"? Há três formas, da pior à melhor:
     </p>
